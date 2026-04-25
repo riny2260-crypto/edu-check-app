@@ -1,0 +1,7 @@
+streamlit
+supabase
+easyocr
+pymupdf
+pandas
+pillow
+numpy
